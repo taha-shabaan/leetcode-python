@@ -68,7 +68,7 @@ Each solution exposes the same `Solution` class LeetCode expects plus a `_self_t
 | Linked List | 0 | 0 |
 | Trees | 0 | 0 |
 | Tries | 1 | 0 |
-| Heap | 0 | 0 |
+| Heap | 1 | 0 |
 | Backtracking | 7 | 0 |
 | Graphs | 9 | 0 |
 | 1-D DP | 1 | 0 |
@@ -79,7 +79,7 @@ Each solution exposes the same `Solution` class LeetCode expects plus a `_self_t
 | Bit Manipulation | 0 | 0 |
 | Strings | 0 | 0 |
 | Misc | 0 | 0 |
-| **Total** | **23** | **0** |
+| **Total** | **24** | **0** |
 
 ## Topics
 
